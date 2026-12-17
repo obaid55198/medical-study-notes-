@@ -1,5 +1,4 @@
-# medical-study-notes-
-a practice respository for ICT labortory work
+
 # Medical Study Notes
 
 This repository contains educational notes for medical students as part of ICT laboratory work.
